@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Home Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-custom ">
+            <div class="container-fluid d-flex align-items-center flex-wrap ms-4 me-0 ">
+                <a class="navbar-brand p-0" href="#"><img class="logo-img" src="./assets/imgs/Netflix_Logo_RGB.png"
+                        alt=""></a>
+
+                <div class="collapse navbar-collapse order-4 order-md-1 " id="navbarNavDropdown">
+                    <ul class="navbar-nav gap-3 mt-4 mb-4 mt-lg-0 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white custom-navbar-link dropdown-item" aria-current="page"
+                                href="#">Home</a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link  text-white custom-navbar-link" href="#">TV Shows</a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link  text-white custom-navbar-link" href="#">Movies</a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link  text-white custom-navbar-link" href="#">Recently Added</a>
+                        </li>
+                        <li class="nav-item ">
+                            <a class="nav-link  text-white custom-navbar-link" href="#">My List</a>
+                        </li>
+
+                    </ul>
+                </div>
+                <div class="navbar-actions d-flex align-items-center gap-3 order-2 order-md-2">
+                    <a href class="text-light d-flex align-items-center"><ion-icon name="search-outline"></ion-icon></a>
+                    <a class="text-decoration-none text-white custom-navbar-link" href="#">KIDS</a>
+                    <a class="text-decoration-none text-white d-flex align-items-center " href="#"><ion-icon
+                            name="notifications"></ion-icon></a>
+
+                    <div class="nav-item dropdown text-white list-unstyled ">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            <img class="custom-profile-pic"
+                                src="./assets/netflix-profile-pictures-1000-x-1000-88wkdmjrorckekha.jpg" alt="">
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end bg-black">
+
+                            <li>
+                                <div class="d-flex align-items-center mx-3 gap-3">
+                                    <div class="d-flex align-items-center">
+                                        <img class=" custom-profile-pic-dropdown"
+                                            src="./assets/netflix-profile-pictures-1000-x-1000-88wkdmjrorckekha.jpg"
+                                            alt="">
+                                    </div>
+                                    <div class="d-flex align-items-center">
+                                        <p class="text-white m-0">Giovanni </p>
+                                    </div>
+
+                                </div>
+                            </li>
+                            <hr class="text-light m-2">
+                            <li><a class="dropdown-item text-white" href="#">Profile</a></li>
+                            <li><a class="dropdown-item  text-white" href="#">Setting</a></li>
+                            <li><a class="dropdown-item  text-white" href="#">Log Out</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+                <button class="navbar-toggler order-3 order-lg-3 " type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+
+            </div>
+
+        </nav>
+
+
+    </header>
+    <main>
+        <!--Title-->
+        <section class="mt-3 container-fluid d-flex align-items-center justify-content-between">
+            <div class="mx-4 d-flex gap-3 align-items-center ">
+                <div class="">
+                    <h1 class="text-white fs-2 m-2">TV Shows</h1>
+                </div>
+                <div class="dropdown nav-item bg-black border border-white">
+                    <a class="nav-link dropdown-toggle text-white px-2 py-1" href="#" role="button"
+                        data-bs-toggle="dropdown" aria-expanded="false">
+                        Genres
+                    </a>
+
+                    <ul class="dropdown-menu dropdown-menu-start bg-black border border-white">
+                        <li><a class="dropdown-item text-white" href="#">Action</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Adventure</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Anime</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Comedy</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Crime</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Documentaries</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Drama</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Family</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Fantasy</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Horror</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Mystery</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Reality</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Romance</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Sci-Fi</a></li>
+                        <li><a class="dropdown-item text-white" href="#">Thriller</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="d-flex align-items-center me-2 ">
+                <a class="d-flex align-items-center  " href=""><ion-icon
+                        class="border border-secondary text-white  p-1 px-2 custom-icon" name="list"></ion-icon></a>
+                <a class="d-flex align-items-center " href=""><ion-icon
+                        class="border border-secondary text-white  p-1 px-2 custom-icon " name="grid"></ion-icon></a>
+            </div>
+
+        </section>
+        <!--Primo Slider-->
+        <section class="container-fluid">
+            <div class="mx-4 ">
+                <h3 class="text-white m-2 mb-0 mt-4 fs-5">Trending Now</h3>
+            </div>
+            <div class="container-fluid  ms-3">
+                <div class="row g-2  movie-slider ">
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/2.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/3.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/4.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/5.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/6.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/7.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/8.png" alt="">
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+        <!--Secondo Slider-->
+        <section class="container-fluid">
+            <div class="mx-4 ">
+                <h3 class="text-white m-2 mb-0 mt-4 fs-5">Watch It Again</h3>
+            </div>
+            <div class="container-fluid  ms-3">
+                <div class="row g-2  movie-slider ">
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/9.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/10.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/11.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/12.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/5.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/13.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/14.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/15.png" alt="">
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+        <!--Terzo Slider-->
+        <section class="container-fluid">
+            <div class="mx-4 ">
+                <h3 class="text-white m-2 mb-0 mt-4 fs-5">New Relases</h3>
+            </div>
+            <div class="container-fluid  ms-3">
+                <div class="row g-2  movie-slider ">
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/16.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/17.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/18.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/1.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/2.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/3.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/4.png" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 col-lg-2">
+                        <div class="">
+                            <img class="w-100 img-fluid " src="./assets/imgs/movies/5.png" alt="">
+                        </div>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+    <footer class="container-fluid  ms-4 d-flex justify-content-start justify-content-md-center ">
+        <section class="d-flex flex-column  w-50">
+            <div class=" d-flex gap-3 ">
+                <a class="text-secondary fs-3" href=""><ion-icon name="logo-facebook"></ion-icon></a>
+                <a class="text-secondary fs-3" href=""><ion-icon name="logo-instagram"></ion-icon></a>
+                <a class="text-secondary fs-3" href=""><ion-icon name="logo-twitter"></ion-icon></a>
+                <a class="text-secondary fs-3" href=""><ion-icon name="logo-youtube"></ion-icon></a></a>
+            </div>
+            <div class="d-flex links-box ">
+             <div class="d-flex flex-column">
+                <a class="footer-link" href="">Audio and subtitles</a>
+                <a class="footer-link" href="">Media Center</a>
+                <a class="footer-link" href="">Privacy</a>
+                
+                <a class="footer-link" href="">Contact Us</a>
+
+            </div>
+            <div class="d-flex flex-column">
+                <a class="footer-link" href="">Audio Description
+                </a>
+                <a class="footer-link" href="">Investor Relations</a>
+                <a class="footer-link" href="">Legal Notices</a>
+             
+
+            </div>
+           <div class="d-flex flex-column">
+                <a class="footer-link" href="">Help Center</a>
+                <a class="footer-link" href="">Jobs</a>
+                <a class="footer-link" href="">Cookie Preferences</a>
+                
+        
+
+            </div>
+             <div class="d-flex flex-column">
+                <a class="footer-link" href="">Gift Cards</a>
+                <a class="footer-link" href="">Terms of Use</a>
+                <a class="footer-link" href="">Corporate Information</a>
+                
+        
+
+            </div>
+            </div>
+            <div class="mt-3">
+                <a class="border border-secondary footer-link p-1  " href="">Service Code</a>
+            </div>
+            <div class="mt-4">
+                <p class="text-secondary final-p">© 1997-2019 Netflix,Inc {i-23135423142}</p>
+            </div>
+
+        </section>
+
+    </footer>
+    <script src="./script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</body>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+html,
+body {
+    overflow-x: hidden;
+}
+
+body {
+    background-color: rgba(20, 20, 20);
+}
+
+.navbar-custom {
+    background-color: rgba(20, 20, 20);
+
+}
+
+.custom-icon {
+    font-size: 15px;
+    margin: 0;
+}
+
+.custom-button {
+    transition: transform 0.3s ease-in-out;
+}
+
+.custom-button:hover {
+    transform: scale(0.2);
+}
+
+.logo-img {
+    width: 80px;
+}
+
+.custom-navbar-link {
+    color: white;
+    font-size: 0.8em;
+    font-weight: bold;
+}
+
+.custom-profile-pic {
+    width: 25px;
+}
+
+.navbar-actions {
+    flex-shrink: 0;
+}
+
+
+
+.navbar-actions .dropdown {
+    position: relative;
+}
+
+.navbar-actions .dropdown-menu {
+    right: 0;
+    left: auto;
+}
+
+.custom-profile-pic-dropdown {
+    width: 30px;
+}
+
+.dropdown-menu .dropdown-item:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: white;
+}
+
+@media (min-width: 992px) {
+    .w-lg-auto {
+        width: auto !important;
+    }
+}
+
+.movie-slider {
+    overflow-x: auto;
+    overflow-y: visible;
+    scroll-behavior: smooth;
+    flex-wrap: nowrap;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.movie-slider.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+
+.movie-slider>div {
+    flex: 0 0 auto;
+    position: relative;
+    z-index: 1;
+    transition: transform 0.25s ease;
+}
+
+.movie-slider>div:hover {
+    transform: scale(1.10);
+    z-index: 50;
+}
+
+.movie-slider img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    display: block;
+}
+
+@media (min-width: 992px) {
+    .movie-slider img {
+        height: 100%;
+        width: 100%;
+    }
+}
+
+.movie-slider > div:first-child {
+  transform-origin: left center;
+}
+
+.movie-slider > div:last-child {
+  transform-origin: right center;
+}
+
+footer {
+    margin-top: 120px;
+}
+
+.footer-link {
+    text-decoration: none;
+    color: lightslategray;
+    font-size: 12px;
+    margin-bottom: 8px;
+    margin-top: 10px;
+}
+
+.links-box{
+    gap: 10vh;
+}
+
+.final-p {
+    font-size: 8px;
+}
